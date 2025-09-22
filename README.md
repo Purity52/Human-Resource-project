@@ -3,7 +3,6 @@
 
 # Dataset Overview
 - File: HRDataset_v14.csv
-- Source: Kaggle -Human Resources Dataset
 - Row: 311
 - Columns: 36
 # Columns used in this project:
