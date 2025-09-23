@@ -1,5 +1,5 @@
 #### Human Resource Data Visualization Project
-# This project explores the HRDataset dataset using Python to create visualizations and uncover insights about employees. The analysis focuses on understanding workforce distribution, salaries, engagement, and satisfaction levels across the organization.
+This project explores the HRDataset dataset using Python to create visualizations and uncover insights about employees. The analysis focuses on understanding workforce distribution, salaries, engagement, and satisfaction levels across the organization.
 
 # Dataset Overview
 - File: HRDataset_v14.csv
