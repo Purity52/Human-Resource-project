@@ -1,11 +1,10 @@
 # Human Resource Data Visualization Project
 This project explores the HRDataset dataset using Python to create visualizations and uncover insights about employees. The analysis focuses on understanding workforce distribution, salaries, engagement, and satisfaction levels across the organization.
 
-# Dataset Overview
-- File: HRDataset_v14.csv
+#### Dataset Overview
 - Row: 311
 - Columns: 36
-# Columns used in this project:
+#### Columns used in this project:
 - Salary - Employee salary
 - Department - Department of employment
 - Sex- Male/Female
@@ -15,7 +14,7 @@ This project explores the HRDataset dataset using Python to create visualization
 - EmploymentStatus - Active, Voluntarily Terminated, Terminated for Cause
 
 # Analysis and Visualizations
-# The project answers the following questions using charts:
+##### The project answers the following questions using charts:
 - Distribution of Salaries - Histogram showing how salaries are spread across employees.
 - Department Sizes - Count of employees per department.
 - Employment Status - Pie chart of Active vs. Terminated employees.
